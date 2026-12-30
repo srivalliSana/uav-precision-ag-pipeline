@@ -1,0 +1,16 @@
+# Python Dependencies
+numpy
+pandas
+geopandas
+shapely
+scikit-learn
+scipy
+matplotlib
+
+# ---------------------------------------------------------
+# External Tools & Software Required (Not installable via pip)
+# ---------------------------------------------------------
+# - Docker (for running OpenDroneMap)
+# - OpenDroneMap (ODM) - UAV orthomosaic generation
+# - QGIS - Spatial visualization, vector editing & analysis
+# - VS Code or Jupyter Notebook - ML classification & Python scripting
